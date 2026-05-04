@@ -101,6 +101,8 @@ app.delete("/contracts/:id", auth, async (req, res) => {
   res.sendStatus(200);
 });
 
-app.listen(process.env.PORT || 3001, () =>
-  console.log("Server running...")
-);
+const PORT = process.env.PORT || 3001;
+
+app.listen(PORT, () => {
+  console.log("Server running on " + PORT);
+});
